@@ -1,0 +1,11 @@
+/Users/amirarashed/Lab3/CalculatorLib/bin/Debug/net10.0/CalculatorLib.deps.json
+/Users/amirarashed/Lab3/CalculatorLib/bin/Debug/net10.0/CalculatorLib.dll
+/Users/amirarashed/Lab3/CalculatorLib/bin/Debug/net10.0/CalculatorLib.pdb
+/Users/amirarashed/Lab3/CalculatorLib/obj/Debug/net10.0/CalculatorLib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amirarashed/Lab3/CalculatorLib/obj/Debug/net10.0/CalculatorLib.AssemblyInfoInputs.cache
+/Users/amirarashed/Lab3/CalculatorLib/obj/Debug/net10.0/CalculatorLib.AssemblyInfo.cs
+/Users/amirarashed/Lab3/CalculatorLib/obj/Debug/net10.0/CalculatorLib.csproj.CoreCompileInputs.cache
+/Users/amirarashed/Lab3/CalculatorLib/obj/Debug/net10.0/CalculatorLib.dll
+/Users/amirarashed/Lab3/CalculatorLib/obj/Debug/net10.0/refint/CalculatorLib.dll
+/Users/amirarashed/Lab3/CalculatorLib/obj/Debug/net10.0/CalculatorLib.pdb
+/Users/amirarashed/Lab3/CalculatorLib/obj/Debug/net10.0/ref/CalculatorLib.dll
